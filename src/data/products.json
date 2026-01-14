@@ -1,0 +1,108 @@
+{
+  "version": "1.1",
+  "families": [
+    {
+      "id": "umini_p",
+      "name": "UMini P",
+      "environment": "indoor",
+      "cabinets": [
+        {
+          "width_mm": 600,
+          "height_mm": 337.5,
+          "variants": [
+            {
+              "pitch_mm": 1.2,
+              "pixels_w": 480,
+              "pixels_h": 270
+            },
+            {
+              "pitch_mm": 1.5,
+              "pixels_w": 384,
+              "pixels_h": 216
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umate_lm",
+      "name": "Umate LM",
+      "environment": "indoor",
+      "cabinets": [
+        {
+          "width_mm": 1000,
+          "height_mm": 500,
+          "variants": [
+            {
+              "pitch_mm": 1.9,
+              "pixels_w": 512,
+              "pixels_h": 256
+            },
+            {
+              "pitch_mm": 2.5,
+              "pixels_w": 400,
+              "pixels_h": 200
+            }
+          ]
+        },
+        {
+          "width_mm": 500,
+          "height_mm": 250,
+          "variants": [
+            {
+              "pitch_mm": 1.9,
+              "pixels_w": 256,
+              "pixels_h": 128
+            },
+            {
+              "pitch_mm": 2.5,
+              "pixels_w": 200,
+              "pixels_h": 100
+            }
+          ]
+        },
+        {
+          "width_mm": 750,
+          "height_mm": 250,
+          "variants": [
+            {
+              "pitch_mm": 1.9,
+              "pixels_w": 384,
+              "pixels_h": 128
+            },
+            {
+              "pitch_mm": 2.5,
+              "pixels_w": 300,
+              "pixels_h": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umate_lm_o",
+      "name": "Umate LM O",
+      "environment": "outdoor",
+      "cabinets": [
+        {
+          "width_mm": 500,
+          "height_mm": 500,
+          "variants": [
+            {
+              "pitch_mm": 3.9
+            }
+          ]
+        },
+        {
+          "width_mm": 1000,
+          "height_mm": 1000,
+          "variants": [
+            {
+              "pitch_mm": 3.9
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
